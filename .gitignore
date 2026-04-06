@@ -1,0 +1,8 @@
+# Entorno virtual
+venv/
+
+# Archivos de Python compilados
+__pycache__/
+*.pyc
+
+# Base de datos SQLite (opcional)
